@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+#Fish {
+  margin: auto;
+  outline: 1px solid green;
+}
+
+audio {
+    display: none;
+    visibility: hidden;
+}
+
+.Topbars {
+    /* width: 98.4vw; */
+    height: 10vh;
+    background-color: rgb(93, 143, 219);
+}
+
+.middle {
+    display: flex;
+    height: calc(100vh - 10vh - 20vh);
+}
+
+.Sidebars {
+    height: inherit;
+}
+
+.small  {
+    display: flex;
+    /* height: 90vh; */
+    width: 20vw;
+    background-color: rgb(28, 90, 184);
+}
+
+.Ads {
+    background-color: rgb(64, 78, 100);
+    height: 20vh;
+    font-size: 2.5rem;
+}
+
+#fishtext {
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 100px;
+    color: rgb(178, 209, 255);
+}
+
+p, h1 {
+    margin: 0;
+    padding: 0;
+}
+
+.madeFish {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    outline: 1px solid red;
+
+    transition: all 1s ease-in-out;
+    overflow: hidden;
+}
+
+.madeFish img {
+    width: 4vw;
+    height: 4vh;
+    overflow: hidden;
+}
+
+.upgrades {
+    width: inherit;
+    height: inherit;
+}
+
+#fishUp {
+    display: block;
+    width: inherit;
+    height: 30%;
+}
+
+#realFish {
+    width: 30%;
+    height: inherit;
+    display: inline;
+}
+
+.textDesc {
+    display: inline;
+}
