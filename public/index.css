@@ -1,3 +1,8 @@
+* {
+    font-family: "Smooch Sans", sans-serif;
+    color: rgb(178, 209, 255);
+}
+
 body {
     margin: 0;
     padding: 0;
@@ -6,8 +11,20 @@ body {
 
 #Fish {
   margin: auto;
-  outline: 1px solid green;
 }
+
+#back {
+  margin: auto;
+  z-index: -1;
+  position: absolute;
+ 
+}
+
+#actualback {
+ width: 90vw;
+ height: 90vh;
+}
+
 
 audio {
     display: none;
@@ -48,6 +65,24 @@ audio {
     color: rgb(178, 209, 255);
 }
 
+#fishdupe {
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 100px;
+    color: rgb(178, 209, 255);
+}
+
+#fishdur {
+    font-family: "Smooch Sans", sans-serif;
+    font-size: 100px;
+    color: rgb(178, 209, 255);
+}
+
+.Topbars p {
+    filter: drop-shadow(0px 0px 5px #001e31);
+    display: inline;
+    margin: 50px;
+}
+
 p, h1 {
     margin: 0;
     padding: 0;
@@ -57,9 +92,8 @@ p, h1 {
     position: absolute;
     left: 0px;
     top: 0px;
-    outline: 1px solid red;
 
-    transition: all 1s ease-in-out;
+    transition: all .3s ease-in-out;
     overflow: hidden;
 }
 
@@ -72,6 +106,7 @@ p, h1 {
 .upgrades {
     width: inherit;
     height: inherit;
+    overflow-y: auto;
 }
 
 #fishUp {
@@ -88,4 +123,8 @@ p, h1 {
 
 .textDesc {
     display: inline;
+}
+
+p {
+    font-size: 30px;
 }
